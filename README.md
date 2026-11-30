@@ -1,6 +1,6 @@
 # 蓝桥杯单片机在线仿真器
 
-[打开仿真器](https://lanqiao.thecode.blog/) · [下载按键示例 HEX](https://github.com/hyxsbcjg/LanQiao/raw/refs/heads/main/engine/samples/key_seg/prj/Objects/key_seg.hex)
+[打开仿真器](https://lanqiao.thecode.blog/) · [下载按键示例 HEX](https://github.com/ByKite/LanQiao/raw/refs/heads/main/engine/samples/key_seg/prj/Objects/key_seg.hex)
 
 把 Keil 编译的 HEX 拖进网页，就能在浏览器里操作虚拟实验板。固件只在本地运行。试用按键示例时，保持 **KBD · 矩阵** 模式，按住 **S4**，数码管显示 **1**；松开恢复 **0**。
 
