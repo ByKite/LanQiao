@@ -2,6 +2,7 @@
 *
 !*/
 !/.gitignore
+!/.github/workflows/*.yml
 !/README.md
 !/LICENSE
 !/index.html
